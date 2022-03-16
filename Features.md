@@ -11,9 +11,12 @@
 |-----|---------|--------|
 |9A-91|0.1.0|ThatAvocado_Boi|
 |Ace of Spades|0.1.0|JaMychal1|
+|AK-74|0.5.0|VIKTORWOOD|
+|AK-74M|0.5.0|VIKTORWOOD|
 |AK-105|0.2.0|ThatAvocado_Boi|
 |AKM|0.3.0|VIKTORWOOD|
 |AKM Custom|0.3.0|VIKTORWOOD|
+|AKS-74U|0.5.0|VIKTORWOOD|
 |AUG|0.2.0|JamesTheMaker|
 |AWM|0.4.0|VIKTORWOOD|
 |Banshee|0.2.0|ThatAvocado_Boi|
@@ -21,6 +24,7 @@
 |FN2000|0.2.0|ThatAvocado_Boi|
 |G11|0.2.0|ThatAvocado_Boi|
 |Glock-18|0.3.0|VIKTORWOOD|
+|M16A2|0.5.0|VIKTORWOOD|
 |M4A1-S|0.3.0|VIKTORWOOD|
 |M4A4|0.3.0|VIKTORWOOD|
 |MAC-10|0.4.0|VIKTORWOOD|
@@ -31,6 +35,7 @@
 |Raven's Claw|0.2.0|ThatAvocado_Boi|
 |Schwarzlose|0.2.0|SirSpark1313|
 |SSG-08|0.3.0|VIKTORWOOD|
+|USP|0.5.0|VIKTORWOOD|
 |Val|0.2.0|ThatAvocado_Boi|
 |Vector|0.1.0|ThatAvocado_Boi|
 |Vintorez|0.2.0|ThatAvocado_Boi|
@@ -41,6 +46,7 @@
 |-------|---------|---------|
 |Extra Long Scope|upcoming|VIKTORWOOD|
 |Holo Scope|0.1.0|ThatAvocado_Boi|
+|Kobra|upcoming|VIKTORWOOD|
 |Zerkalo Scope|0.2.0|ThatAvocado_Boi|
 
 
