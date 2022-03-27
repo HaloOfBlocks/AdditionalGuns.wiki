@@ -37,7 +37,7 @@
 |Raven's Claw|0.2.0|ThatAvocado_Boi|
 |Schwarzlose|0.2.0|SirSpark1313|
 |SSG-08|0.3.0|VIKTORWOOD|
-|UMP45|0.5.0|Mercuriousity|
+|UMP45|upcoming|Mercuriousity|
 |USP|0.5.0|VIKTORWOOD|
 |Val|0.2.0|ThatAvocado_Boi|
 |Vector|0.1.0|ThatAvocado_Boi|
