@@ -24,17 +24,20 @@
 |FN2000|0.2.0|ThatAvocado_Boi|
 |G11|0.2.0|ThatAvocado_Boi|
 |Glock-18|0.3.0|VIKTORWOOD|
+|M1014|0.5.0|Mercuriousity|
 |M16A2|0.5.0|VIKTORWOOD|
 |M4A1-S|0.3.0|VIKTORWOOD|
 |M4A4|0.3.0|VIKTORWOOD|
 |MAC-10|0.4.0|VIKTORWOOD|
 |Mammoth|0.2.0|ThatAvocado_Boi|
 |MAT-49|0.2.0|SirSpark1313|
+|MP7A2|0.5.0|Mercuriousity|
 |Ots-03|0.2.0|ThatAvocado_Boi|
 |PP-19 Bizon|0.2.0|ThatAvocado_Boi|
 |Raven's Claw|0.2.0|ThatAvocado_Boi|
 |Schwarzlose|0.2.0|SirSpark1313|
 |SSG-08|0.3.0|VIKTORWOOD|
+|UMP45|0.5.0|Mercuriousity|
 |USP|0.5.0|VIKTORWOOD|
 |Val|0.2.0|ThatAvocado_Boi|
 |Vector|0.1.0|ThatAvocado_Boi|
@@ -46,7 +49,7 @@
 |-------|---------|---------|
 |Extra Long Scope|upcoming|VIKTORWOOD|
 |Holo Scope|0.1.0|ThatAvocado_Boi|
-|Kobra|upcoming|VIKTORWOOD|
+|Kobra|0.5.0|VIKTORWOOD|
 |Zerkalo Scope|0.2.0|ThatAvocado_Boi|
 
 
