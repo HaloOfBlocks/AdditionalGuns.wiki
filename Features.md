@@ -2,7 +2,7 @@
 * Assets created by the community!
 * A client-side config option to disable the enchantment glint on guns.
 * Workbench recipes for every Gun/Attachment/Bullet.
-* Custom sounds *[Work In Progress, not fully implemented yet]*
+* Custom sounds *[Work In Progress, over 10+ custom sounds have been implemented as of 0.6.0]*
 
 ## Content
 
@@ -11,8 +11,11 @@
 |-----|---------|--------|
 |9A-91|0.1.0|ThatAvocado_Boi|
 |Ace of Spades|0.1.0|JaMychal1|
+|AK-12|0.6.0|VIKTORWOOD|
+|AK-15|0.6.0|VIKTORWOOD|
 |AK-74|0.5.0|VIKTORWOOD|
 |AK-74M|0.5.0|VIKTORWOOD|
+|AK-104|0.6.0|VIKTORWOOD|
 |AK-105|0.2.0|ThatAvocado_Boi|
 |AKM|0.3.0|VIKTORWOOD|
 |AKM Custom|0.3.0|VIKTORWOOD|
@@ -33,6 +36,7 @@
 |MAT-49|0.2.0|SirSpark1313|
 |MP7A2|0.5.0|Mercuriousity|
 |Ots-03|0.2.0|ThatAvocado_Boi|
+|P250|0.6.0|VIKTORWOOD|
 |PP-19 Bizon|0.2.0|ThatAvocado_Boi|
 |Raven's Claw|0.2.0|ThatAvocado_Boi|
 |Schwarzlose|0.2.0|SirSpark1313|
@@ -47,9 +51,9 @@
 ### Scopes
 | Scope | Version | Made by |
 |-------|---------|---------|
-|Extra Long Scope|upcoming|VIKTORWOOD|
 |Holo Scope|0.1.0|ThatAvocado_Boi|
 |Kobra|0.5.0|VIKTORWOOD|
+|Ultra Long Scope|upcoming|VIKTORWOOD|
 |Zerkalo Scope|0.2.0|ThatAvocado_Boi|
 
 
@@ -64,6 +68,8 @@
 | Barrel | Version | Made by |
 |--------|---------|---------|
 |Muzzle Brake|0.2.0|ThatAvocado_Boi|
+|Sniper Muzzle Brake|0.6.0|VIKTORWOOD|
+|Tactical Silencer|0.6.0|VIKTORWOOD|
 
 
 ### Under Barrels
