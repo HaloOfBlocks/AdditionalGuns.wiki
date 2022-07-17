@@ -2,7 +2,7 @@
 * Assets created by the community!
 * A client-side config option to disable the enchantment glint on guns.
 * Workbench recipes for every Gun/Attachment/Bullet.
-* Custom sounds *[Work In Progress, over 10+ custom sounds have been implemented as of 0.6.0]*
+* Custom sounds for (almost) every gun!
 
 ## Content
 
@@ -29,9 +29,11 @@
 |Glock-18|0.3.0|VIKTORWOOD|
 |M1014|0.5.0|Mercuriousity|
 |M16A2|0.5.0|VIKTORWOOD|
+|M1911|0.7.0|Joel McCassidy|
 |M4A1-S|0.3.0|VIKTORWOOD|
 |M4A4|0.3.0|VIKTORWOOD|
 |MAC-10|0.4.0|VIKTORWOOD|
+|Magnum|0.7.0|CasualNoLifer & Wh1therFl1nt343|
 |Mammoth|0.2.0|ThatAvocado_Boi|
 |MAT-49|0.2.0|SirSpark1313|
 |MP7A2|0.5.0|Mercuriousity|
@@ -69,6 +71,7 @@
 |--------|---------|---------|
 |Muzzle Brake|0.2.0|ThatAvocado_Boi|
 |Sniper Muzzle Brake|0.6.0|VIKTORWOOD|
+|Tactical Muzzle Brake|0.7.0|Igggosha|
 |Tactical Silencer|0.6.0|VIKTORWOOD|
 
 
@@ -78,7 +81,27 @@
 |Angled Grip|0.1.0|ThatAvocado_Boi|
 
 
-### Ammunition
+### Bullets
+| Bullet | Version | Made by |
+|Heavy Bullet|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+|Long Bullet|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+|Medium Bullet|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+|Short Bullet|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+|Small Bullet|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+|Special Bullet|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+
+
+### Bullet Casings
+| Bullet | Version | Made by |
+|Heavy Bullet Casing|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+|Long Bullet Casing|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+|Medium Bullet Casing|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+|Short Bullet Casing|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+|Small Bullet Casing|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+|Special Bullet Casing|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
+
+
+### Ammunition (Removed in 0.7.0!!)
 | Ammunition | Version | Made by |
 |------------|---------|---------|
 |9|0.2.0|ThatAvocado_Boi|
