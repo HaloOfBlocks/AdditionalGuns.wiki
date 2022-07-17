@@ -83,6 +83,7 @@
 
 ### Bullets
 | Bullet | Version | Made by |
+|--------|---------|---------|
 |Heavy Bullet|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
 |Long Bullet|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
 |Medium Bullet|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
@@ -93,6 +94,7 @@
 
 ### Bullet Casings
 | Bullet | Version | Made by |
+|--------|---------|---------|
 |Heavy Bullet Casing|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
 |Long Bullet Casing|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
 |Medium Bullet Casing|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
