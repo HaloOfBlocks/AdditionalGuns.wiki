@@ -103,7 +103,7 @@
 |Special Bullet Casing|0.7.0|CasualNoLifer (Based on ThatAvocado_Boi's work)|
 
 
-### Ammunition (Removed in 0.7.0!!)
+### Ammunition (Removed in 0.7.0, replaced by bullets listed above)
 | Ammunition | Version | Made by |
 |------------|---------|---------|
 |9|0.2.0|ThatAvocado_Boi|
