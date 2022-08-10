@@ -1,4 +1,4 @@
-* [Home](https://github.com/Mr-Pineapple/AdditionalGuns/wiki)
-* [Features](https://github.com/Mr-Pineapple/AdditionalGuns/wiki/Features)
-* [How To Contribute: Introduction](https://github.com/Mr-Pineapple/AdditionalGuns/wiki/How-To-Contribute:-Introduction)
-* [Pull Request Guidelines](https://github.com/Mr-Pineapple/AdditionalGuns/wiki/Pull-Request-Guidelines)
+* [Home](https://github.com/Pinelog-Studios/AdditionalGuns/wiki)
+* [Features](https://github.com/Pinelog-Studios/AdditionalGuns/wiki/Features)
+* [How To Contribute: Introduction](https://github.com/Pinelog-Studios/AdditionalGuns/wiki/How-To-Contribute---Introduction)
+* [Pull Request Guidelines](https://github.com/Pinelog-Studios/AdditionalGuns/wiki/Pull-Request-Guidelines)
